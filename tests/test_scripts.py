@@ -145,7 +145,7 @@ def test_metadata_lint_catches_a_planted_key(tmp_path):
     import shutil
     shutil.copytree(os.path.join(ROOT, "force-app"), tmp_path / "force-app")
     bad = tmp_path / "force-app" / "main" / "default" / "classes" / "ClaudeLeadScorer.cls"
-    fake_key = "sk-" + "ant-api03-" + "A" * 20  # built at run time so the repo itself stays clean
+    fake_key = "-".join(["sk", "ant", "api03", "A" * 20])  # built at run time so the repo itself stays clean
     bad.write_text(bad.read_text() + f"\n// req.setHeader('x-api-key', '{fake_key}');\n")
     errors = lint_metadata.check(tmp_path)
     assert any("possible secret" in e for e in errors)

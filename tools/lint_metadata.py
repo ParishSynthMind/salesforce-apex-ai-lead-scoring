@@ -42,11 +42,11 @@ def check(root=ROOT):
         if not code.with_name(code.name + "-meta.xml").exists():
             errors.append(f"missing meta.xml for {code.name}")
 
-    skip = {".git", ".venv", "node_modules", ".sfdx", ".sf", "media"}
+    skip = {".git", ".venv", "node_modules", ".sfdx", ".sf", "media", "__pycache__", ".pytest_cache"}
     for f in root.rglob("*"):
         if not f.is_file() or skip & set(f.relative_to(root).parts):
             continue
-        if f.suffix in {".png", ".jpg", ".gif"}:
+        if f.suffix in {".png", ".jpg", ".gif", ".pyc"}:
             continue
         text = f.read_text(encoding="utf-8", errors="ignore")
         for pat in SECRET_PATTERNS:
