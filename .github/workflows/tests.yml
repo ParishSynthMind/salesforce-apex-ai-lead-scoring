@@ -1,0 +1,22 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Metadata lint (XML, secrets, credential use, field permissions)
+        run: python tools/lint_metadata.py
+      - name: Python tests (Salesforce CLI mocked, no secrets needed)
+        run: pytest -v
+      # Apex tests need a Salesforce org, so they are run against a Developer
+      # Edition org and the results are recorded in the README.

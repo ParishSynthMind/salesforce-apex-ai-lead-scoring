@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AI_Review_Reason__c</fullName>
+    <label>AI Review Reason</label>
+    <description>Why the lead was flagged for review (low confidence, malformed reply, API error).</description>
+    <length>255</length>
+    <type>Text</type>
+    <required>false</required>
+</CustomField>

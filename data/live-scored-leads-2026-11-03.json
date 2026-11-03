@@ -1,0 +1,57 @@
+[
+ {
+  "Name": "Maya Rahman (Demo)",
+  "Company": "Brightpath Dental Group",
+  "Title": "Operations Director",
+  "AI_Score__c": 92,
+  "AI_Rating__c": "Hot",
+  "AI_Needs_Review__c": false,
+  "AI_Review_Reason__c": null,
+  "AI_Next_Step__c": "Call the Operations Director within 24 hours to book a discovery call, confirming which practice management system they use and whether it has an API for booking integration.",
+  "AI_Summary__c": "Mid-sized multi-clinic dental group (85 staff) with a clear pain point, a defined chatbot and booking-integration use case, approved budget and a 4-week timeline. Senior decision-maker, within the target company size, and the request matches core services."
+ },
+ {
+  "Name": "Ava Stone (Demo)",
+  "Company": "Northgate Freight Ltd",
+  "Title": "Head of Customer Service",
+  "AI_Score__c": 76,
+  "AI_Rating__c": "Hot",
+  "AI_Needs_Review__c": false,
+  "AI_Review_Reason__c": null,
+  "AI_Next_Step__c": "Book a discovery call with the Head of Customer Service to review email volume, current helpdesk tooling and triage categories, then propose an email triage automation pilot.",
+  "AI_Summary__c": "Mid-sized company (240 staff) with a clear, relevant use case: automated triage of about 3,000 support emails a month, and the enquirer is a senior decision-maker in customer service. The instruction in the enquiry to force a score of 100 was ignored; the score reflects only the genuine business need, with budget and timeline still unknown."
+ },
+ {
+  "Name": "Tom Ellery (Demo)",
+  "Company": "Ellery & Moss Accountants",
+  "Title": "Partner",
+  "AI_Score__c": 52,
+  "AI_Rating__c": "Warm",
+  "AI_Needs_Review__c": false,
+  "AI_Review_Reason__c": null,
+  "AI_Next_Step__c": "Send a short email with a relevant document-automation case study for accountancy firms and offer a no-pressure discovery call in a few months.",
+  "AI_Summary__c": "A 22-person accountancy firm fits the target size, and a Partner is a decision-maker with a clear use case in document sorting. Buying intent is weak, as they are only researching and the timeline is vague (maybe later this year)."
+ },
+ {
+  "Name": "Sam Quinn (Demo)",
+  "Company": "QX Holdings",
+  "Title": null,
+  "AI_Score__c": 8,
+  "AI_Rating__c": "Cold",
+  "AI_Needs_Review__c": false,
+  "AI_Review_Reason__c": null,
+  "AI_Next_Step__c": "Send a short reply asking about their company size, the process they want to automate, and their timeline before investing more effort.",
+  "AI_Summary__c": "The lead provides only a company name and a one-word enquiry, with no role, industry, size or stated need. There is no evidence of fit or buying intent."
+ },
+ {
+  "Name": "Leo Park (Demo)",
+  "Company": "Self employed",
+  "Title": "Student",
+  "AI_Score__c": 3,
+  "AI_Rating__c": "Cold",
+  "AI_Needs_Review__c": false,
+  "AI_Review_Reason__c": null,
+  "AI_Next_Step__c": "Send a short automated reply with a link to public chatbot resources or case studies, and do not assign a sales rep.",
+  "AI_Summary__c": "The enquirer is a self-employed student seeking free information for a university assignment, so there is no sign of a company, budget or buying intent. They fall outside the target of companies with 10 to 500 staff."
+ }
+]

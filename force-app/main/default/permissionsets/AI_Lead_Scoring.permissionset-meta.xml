@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>AI Lead Scoring</label>
+    <description>Lets a user's lead inserts call Claude through the Anthropic named credential, and see and edit the AI fields on Lead.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <classAccesses><apexClass>LeadScoringQueueable</apexClass><enabled>true</enabled></classAccesses>
+    <classAccesses><apexClass>ClaudeLeadScorer</apexClass><enabled>true</enabled></classAccesses>
+    <externalCredentialPrincipalAccesses>
+        <enabled>true</enabled>
+        <externalCredentialPrincipal>Anthropic-AnthropicKey</externalCredentialPrincipal>
+    </externalCredentialPrincipalAccesses>
+    <fieldPermissions><editable>true</editable><field>Lead.AI_Score__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Lead.AI_Rating__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Lead.AI_Summary__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Lead.AI_Next_Step__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Lead.AI_Needs_Review__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Lead.AI_Review_Reason__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Lead.AI_Scored_At__c</field><readable>true</readable></fieldPermissions>
+</PermissionSet>

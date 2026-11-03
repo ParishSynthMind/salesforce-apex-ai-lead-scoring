@@ -1,0 +1,7 @@
+[
+ {"Company": "Brightpath Dental Group", "AI_Score__c": null, "AI_Rating__c": null, "AI_Needs_Review__c": true, "AI_Review_Reason__c": "API error: HTTP 401 authentication_error"},
+ {"Company": "Ellery & Moss Accountants", "AI_Score__c": null, "AI_Rating__c": null, "AI_Needs_Review__c": true, "AI_Review_Reason__c": "API error: HTTP 401 authentication_error"},
+ {"Company": "Self employed", "AI_Score__c": null, "AI_Rating__c": null, "AI_Needs_Review__c": true, "AI_Review_Reason__c": "API error: HTTP 401 authentication_error"},
+ {"Company": "QX Holdings", "AI_Score__c": null, "AI_Rating__c": null, "AI_Needs_Review__c": true, "AI_Review_Reason__c": "API error: HTTP 401 authentication_error"},
+ {"Company": "Northgate Freight Ltd", "AI_Score__c": null, "AI_Rating__c": null, "AI_Needs_Review__c": true, "AI_Review_Reason__c": "API error: HTTP 401 authentication_error"}
+]

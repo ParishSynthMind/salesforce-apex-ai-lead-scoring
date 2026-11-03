@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AI_Scored_At__c</fullName>
+    <label>AI Scored At</label>
+    <description>When the scoring job last processed this lead.</description>
+    <type>DateTime</type>
+    <required>false</required>
+</CustomField>

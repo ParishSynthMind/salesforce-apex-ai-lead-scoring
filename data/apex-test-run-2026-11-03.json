@@ -1,0 +1,136 @@
+{
+ "summary": {
+  "outcome": "Passed",
+  "testsRan": 18,
+  "passing": 18,
+  "failing": 0,
+  "testRunCoverage": "97%",
+  "testRunId": "707ak000025kaOs",
+  "testStartTime": "2026-11-03T15:05:13.000Z",
+  "testExecutionTime": "2300 ms"
+ },
+ "tests": [
+  {
+   "name": "ClaudeLeadScorerTest.apiErrorsAreFlagged",
+   "outcome": "Pass",
+   "ms": 43
+  },
+  {
+   "name": "ClaudeLeadScorerTest.badValuesAreFlagged",
+   "outcome": "Pass",
+   "ms": 13
+  },
+  {
+   "name": "ClaudeLeadScorerTest.calloutExceptionIsFlagged",
+   "outcome": "Pass",
+   "ms": 43
+  },
+  {
+   "name": "ClaudeLeadScorerTest.coldAndWarmBands",
+   "outcome": "Pass",
+   "ms": 9
+  },
+  {
+   "name": "ClaudeLeadScorerTest.configFallsBackToSafeDefaults",
+   "outcome": "Pass",
+   "ms": 8
+  },
+  {
+   "name": "ClaudeLeadScorerTest.hotReplyIsAccepted",
+   "outcome": "Pass",
+   "ms": 9
+  },
+  {
+   "name": "ClaudeLeadScorerTest.lowConfidenceIsWrittenButFlagged",
+   "outcome": "Pass",
+   "ms": 9
+  },
+  {
+   "name": "ClaudeLeadScorerTest.malformedJsonIsFlaggedNotGuessed",
+   "outcome": "Pass",
+   "ms": 8
+  },
+  {
+   "name": "ClaudeLeadScorerTest.refusalTruncationAndEmptyRepliesAreFlagged",
+   "outcome": "Pass",
+   "ms": 8
+  },
+  {
+   "name": "ClaudeLeadScorerTest.requestUsesNamedCredentialAndSendsNoContactDetails",
+   "outcome": "Pass",
+   "ms": 11
+  },
+  {
+   "name": "LeadScoringQueueableTest.alreadyScoredLeadsAreSkipped",
+   "outcome": "Pass",
+   "ms": 534
+  },
+  {
+   "name": "LeadScoringQueueableTest.apiErrorFlagsLeadForReview",
+   "outcome": "Pass",
+   "ms": 105
+  },
+  {
+   "name": "LeadScoringQueueableTest.bulkInsertOf200EnqueuesOneJobAndChainsTheRest",
+   "outcome": "Pass",
+   "ms": 1070
+  },
+  {
+   "name": "LeadScoringQueueableTest.coldLeadIsScored",
+   "outcome": "Pass",
+   "ms": 128
+  },
+  {
+   "name": "LeadScoringQueueableTest.disabledConfigDoesNothing",
+   "outcome": "Pass",
+   "ms": 60
+  },
+  {
+   "name": "LeadScoringQueueableTest.emptyJobIsANoOp",
+   "outcome": "Pass",
+   "ms": 26
+  },
+  {
+   "name": "LeadScoringQueueableTest.hotLeadIsScoredByTriggerAndJob",
+   "outcome": "Pass",
+   "ms": 109
+  },
+  {
+   "name": "LeadScoringQueueableTest.malformedReplyFlagsLeadForReview",
+   "outcome": "Pass",
+   "ms": 107
+  }
+ ],
+ "coverage": [
+  {
+   "name": "LeadScoringTriggerHandler",
+   "percent": 87,
+   "covered": 13,
+   "lines": 15
+  },
+  {
+   "name": "LeadScoringConfig",
+   "percent": 95,
+   "covered": 18,
+   "lines": 19
+  },
+  {
+   "name": "ClaudeLeadScorer",
+   "percent": 99,
+   "covered": 147,
+   "lines": 148
+  },
+  {
+   "name": "LeadScoringQueueable",
+   "percent": 93,
+   "covered": 43,
+   "lines": 46
+  },
+  {
+   "name": "LeadAiScoring",
+   "percent": 100,
+   "covered": 1,
+   "lines": 1
+  }
+ ]
+}
