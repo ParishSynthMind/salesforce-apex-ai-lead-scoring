@@ -1,6 +1,6 @@
 {
   "packageDirectories": [{ "path": "force-app", "default": true }],
-  "name": "salesforce-apex-claude-lead-scoring",
+  "name": "salesforce-apex-ai-lead-scoring",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "62.0"
